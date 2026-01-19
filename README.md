@@ -1,4 +1,5 @@
-# HubberCC
+# Hubber.cc
+# Shoutout to Conetic
 
 This is a Node.js project. To run this program on your computer, follow the steps below.
 
